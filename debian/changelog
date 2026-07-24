@@ -1,12 +1,11 @@
-argeo-ggml (0.9.11-2) unstable; urgency=medium
+argeo-ggml (0.9.11-2) stable; urgency=medium
 
   * Upgrade CUDA backend to CUDA v13.3
 
  -- Mathieu Baudier <mbaudier@argeo.org>  Mon, 04 May 2026 09:13:45 +0000
 
-argeo-ggml (0.9.11-1) unstable; urgency=medium
+argeo-ggml (0.9.11-1) stable; urgency=medium
 
   * New package names
 
  -- Mathieu Baudier <mbaudier@argeo.org>  Mon, 04 May 2026 09:13:45 +0000
-
