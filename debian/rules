@@ -8,25 +8,10 @@ export LD = ld.lld
 
 export DEB_BUILD_MAINT_OPTIONS = hardening=-all
 
-# Derivative
-distribution := $(shell lsb_release --id --short)
-distrel := $(shell lsb_release --codename --short)
-derivative := $(shell if dpkg-vendor --derives-from Ubuntu; then echo Ubuntu; \
-               elif dpkg-vendor --derives-from Debian; then echo Debian; \
-               else echo Unknown; fi)
-ifeq ($(distrel),n/a)
-  distrel := sid
-endif
-
 # For multiarch
 include /usr/share/dpkg/architecture.mk
-# For DEB_VERSION_UPSTREAM
-include /usr/share/dpkg/pkg-info.mk
-GGML_BUILD_NUMBER=$(subst 0.0.,,$(DEB_VERSION_UPSTREAM))
 
-# GGML_NATIVE:ON corresponds to -march=native
 CMAKE_OPTS  = -DCMAKE_BUILD_TYPE=RelWithDebInfo \
-              -DGGML_BUILD_NUMBER=$(GGML_BUILD_NUMBER) \
               -DGGML_BUILD_TESTS=OFF \
               -DGGML_BUILD_EXAMPLES=OFF \
               -DGGML_BACKEND_DL=ON \
@@ -95,4 +80,3 @@ override_dh_installexamples:
 
 override_dh_dwz:
 	# Skip dwz optimization when using clang
-	

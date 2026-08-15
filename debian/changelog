@@ -1,10 +1,17 @@
-argeo-ggml (0.9.11-2) stable; urgency=medium
+argeo-ggml (0.20.0-1) trixie; urgency=medium
+
+  * Upgrade upstream
+  * Clean up deb build
+
+ -- Mathieu Baudier <mbaudier@argeo.org>  Sat, 15 Aug 2026 12:21:26 +0200
+
+argeo-ggml (0.9.11-2) trixie; urgency=medium
 
   * Upgrade CUDA backend to CUDA v13.3
 
  -- Mathieu Baudier <mbaudier@argeo.org>  Mon, 04 May 2026 09:13:45 +0000
 
-argeo-ggml (0.9.11-1) stable; urgency=medium
+argeo-ggml (0.9.11-1) trixie; urgency=medium
 
   * New package names
 

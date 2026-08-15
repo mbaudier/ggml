@@ -1,3 +1,6 @@
 # According to https://wiki.debian.org/UsingSymbolsFiles
 # "For C++ libraries it is often better not to ship symbols files."
 argeo-libggml-base0: no-symbols-control-file
+
+# Packages are renamed in order to avoid confusion with official Debian packages
+argeo-libggml-base0: package-name-doesnt-match-sonames
