@@ -20,8 +20,8 @@ Build-Depends: debhelper-compat (= 13),
                glslc               <!pkg.ggml.novulkan>,
                glslang-tools       <!pkg.ggml.novulkan>,
                spirv-headers       <!pkg.ggml.novulkan>,
-               cuda-nvcc-13-3      <!pkg.ggml.nocuda>,
-               libcublas-dev-13-3  <!pkg.ggml.nocuda>,
+               cuda-nvcc-13-5      <!pkg.ggml.nocuda>,
+               libcublas-dev-13-5  <!pkg.ggml.nocuda>,
                libcuda1            <!pkg.ggml.nocuda>,
 # !! DON'T FORGET TO UPDATE d/shlibs.local when updating the CUDA version
 Rules-Requires-Root: no

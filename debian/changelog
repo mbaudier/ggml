@@ -1,6 +1,7 @@
 argeo-ggml (0.26.0-1) trixie; urgency=medium
 
   * Upgrade upstream
+  * Use CUDA v13.5
 
  -- Mathieu Baudier <mbaudier@argeo.org>  Tue, 10 Nov 2026 07:30:11 +0000
 
