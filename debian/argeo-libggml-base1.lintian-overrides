@@ -1,10 +1,6 @@
-# Debian hardening flags are applied,
-# so it seems a false positive
-argeo-libggml0: hardening-no-fortify-functions
-
 # According to https://wiki.debian.org/UsingSymbolsFiles
 # "For C++ libraries it is often better not to ship symbols files."
-argeo-libggml0: no-symbols-control-file
+argeo-libggml-base1: no-symbols-control-file
 
 # Packages are renamed in order to avoid confusion with official Debian packages
-argeo-libggml0: package-name-doesnt-match-sonames
+argeo-libggml-base1: package-name-doesnt-match-sonames

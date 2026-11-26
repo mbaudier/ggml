@@ -26,8 +26,8 @@ Build-Depends: debhelper-compat (= 13),
 # !! DON'T FORGET TO UPDATE d/shlibs.local when updating the CUDA version
 Rules-Requires-Root: no
 
-Package: argeo-libggml-base0
-Conflicts: libggml0
+Package: argeo-libggml-base1
+Conflicts: libggml1
 Architecture: any
 Multi-Arch: same
 Depends: ${misc:Depends},
@@ -36,11 +36,11 @@ Description: Tensor library for machine learning (base)
  The ggml base library provides the backend-independent API
  upon which specialized libraries or applications can be built.
 
-Package: argeo-libggml0
-Conflicts: libggml0
+Package: argeo-libggml1
+Conflicts: libggml1
 Architecture: any
 Multi-Arch: same
-Depends: argeo-libggml-base0 (= ${binary:Version}),
+Depends: argeo-libggml-base1 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends},
 Description: Tensor library for machine learning (loader)
@@ -53,18 +53,18 @@ Conflicts: libggml-dev
 Section: libdevel
 Architecture: any
 Multi-Arch: same
-Depends: argeo-libggml0 (= ${binary:Version}),
-         argeo-libggml-base0 (= ${binary:Version}),
+Depends: argeo-libggml1 (= ${binary:Version}),
+         argeo-libggml-base1 (= ${binary:Version}),
          ${misc:Depends},
 Description: Tensor library for machine learning (development files)
  This developments package provides the files required to build
  software based on ggml.
 
-Package: argeo-libggml0-backend-cpu
-Conflicts: libggml0-backend-cpu
+Package: argeo-libggml1-backend-cpu
+Conflicts: libggml1-backend-cpu
 Architecture: any
 Multi-Arch: same
-Depends: argeo-libggml-base0 (= ${binary:Version}),
+Depends: argeo-libggml-base1 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Tensor library for machine learning (CPU backend)
@@ -76,21 +76,21 @@ Description: Tensor library for machine learning (CPU backend)
  allowing one to run computations on older CPU while still benefiting from
  the capabilities of recent ones.
 
-Package: argeo-libggml0-backend-rpc
+Package: argeo-libggml1-backend-rpc
 Architecture: any
 Multi-Arch: same
-Depends: argeo-libggml-base0 (= ${binary:Version}),
+Depends: argeo-libggml-base1 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Tensor library for machine learning (RPC backend)
  The ggml RPC backend allows one to distribute computations over
  the network on remote ggml backends.
 
-Package: argeo-libggml0-backend-vulkan
+Package: argeo-libggml1-backend-vulkan
 Conflicts: libggml0-backend-vulkan
 Architecture: any
 Multi-Arch: same
-Depends: argeo-libggml-base0 (= ${binary:Version}),
+Depends: argeo-libggml-base1 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Build-Profiles: <!pkg.ggml.novulkan>
@@ -99,11 +99,11 @@ Description: Tensor library for machine learning (Vulkan backend)
  computations based on the Vulkan API. This is typically used
  to leverage GPU parallel computations capabilities.
 
-Package: argeo-libggml0-backend-cuda
-Conflicts: libggml0-backend-cuda
+Package: argeo-libggml1-backend-cuda
+Conflicts: libggml1-backend-cuda
 Architecture: any
 Multi-Arch: same
-Depends: argeo-libggml-base0 (= ${binary:Version}),
+Depends: argeo-libggml-base1 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Build-Profiles: <!pkg.ggml.nocuda>
