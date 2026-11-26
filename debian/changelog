@@ -1,3 +1,9 @@
+argeo-ggml (1.0.0-1) trixie; urgency=medium
+
+  * Upgrade upstream (library transition)
+
+ -- Mathieu Baudier <mbaudier@argeo.org>  Thu, 26 Nov 2026 18:24:14 +0000
+
 argeo-ggml (0.29.0-1) trixie; urgency=medium
 
   * Upgrade upstream (last release before v1.0.0)
